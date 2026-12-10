@@ -57,6 +57,7 @@ npm run dev                  # open http://localhost:3000
 
 ### Document understanding
 - [Scispace](https://typeset.io/) — paper Q&A and explanation
+- [PaperFlow](https://paperflow.one/) — Browser-based research PDF summaries and translated reading views with Markdown export; selectable-text PDFs, sign-in required, free and paid plans. Verify generated notes against the source.
 - [LayoutLM](https://huggingface.co/impira/layoutlm-document-qa) — document QA with layout awareness
 
 ---
